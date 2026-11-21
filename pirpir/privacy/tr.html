@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası — Pırpır: Fener Ağacı</title>
+<meta name="description" content="Pırpır hiçbir kişisel veri toplamaz. İlerleme yalnızca cihazınızda saklanır.">
+<meta name="robots" content="index,follow">
+<link rel="alternate" hreflang="en" href="index.html">
+<style>
+:root{color-scheme:light dark}
+*{box-sizing:border-box}
+body{margin:0;background:#0b1026;color:#f6f1e7;font:16px/1.65 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+h1{font-size:1.9rem;line-height:1.25;margin:0 0 .35rem}
+h2{font-size:1.2rem;margin:2.2rem 0 .6rem;color:#ffd98a}
+h3{font-size:1rem;margin:1.3rem 0 .4rem}
+p,li{color:#dfe3f5}
+a{color:#4fe3c1}
+.lead{color:#9aa3d6;margin:.2rem 0 1.6rem}
+.card{background:#141a3a;border:1px solid #232c55;border-radius:14px;padding:1rem 1.1rem;margin:1.2rem 0}
+nav{display:flex;flex-wrap:wrap;gap:.75rem;margin:0 0 1.8rem;font-size:.95rem}
+nav a{padding:.35rem .7rem;border:1px solid #2b3566;border-radius:999px;text-decoration:none}
+nav a[aria-current]{background:#243066;border-color:#4fe3c1}
+ul{padding-left:1.2rem}
+code{background:#1b2350;padding:.1rem .35rem;border-radius:5px;font-size:.9em}
+footer{margin-top:3rem;padding-top:1.2rem;border-top:1px solid #232c55;color:#9aa3d6;font-size:.9rem}
+@media (prefers-color-scheme:light){
+ body{background:#fbfaf7;color:#1a1a1a}
+ h2{color:#8a5b00} p,li{color:#2e2e2e} .lead{color:#5a6070}
+ .card{background:#fff;border-color:#e3e0d8} code{background:#efece4}
+ nav a{border-color:#d8d3c8} nav a[aria-current]{background:#f0ece0;border-color:#8a5b00}
+ a{color:#0b6b52} footer{color:#5a6070;border-top-color:#e3e0d8}
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Gizlilik Politikası</h1>
+<p class="lead">Pırpır: Fener Ağacı · Son güncelleme: 21 Kasım 2026</p>
+<nav><a href="index.html" hreflang="en" lang="en">English</a><a href="tr.html" aria-current="page" hreflang="tr">Türkçe</a><a href="../support/tr.html">Destek</a></nav>
+
+<div class="card">
+<strong>Kısa özet.</strong> Pırpır hiçbir kişisel veri toplamaz, hiçbir veriyi cihazınızın dışına
+göndermez, reklam/analitik/çökme raporlama SDK’sı içermez ve hiçbir izleme yapmaz. Oyun tamamen
+çevrimdışı çalışır. Oyunun hatırladığı her şey yalnızca cihazınızda saklanır.
+</div>
+
+<h2>1. Topladığımız veriler</h2>
+<p><strong>Hiçbiri.</strong> Uygulama adınızı, e-posta adresinizi, telefon numaranızı veya bir hesap
+bilgisini istemez. Konumunuza, kişilerinize, fotoğraflarınıza, mikrofonunuza, kameranıza ya da
+reklam kimliğine (IDFA) erişmez. Kullanım analitiği ve çökme raporlama servisi içermez.</p>
+
+<h3>1a. İsteğe bağlı tanılama raporu (yalnız cihazda)</h3>
+<p>Ayarlar ekranında <strong>“Tanılama raporu”</strong> bölümü vardır. Uygulamanın kendi yerel hata
+günlüğünü gösterir (en çok 40 satır / 8 000 karakter). Bu günlük:</p>
+<ul>
+<li><strong>yalnızca cihazınızda</strong> tutulur; hiçbir ağ isteği yapmaz,</li>
+<li>kendiliğinden hiçbir yere gönderilmez — yalnızca <em>siz</em> “Paylaş”a bastığınızda iOS’un
+sistem paylaşım sayfası açılır ve orada da vazgeçebilirsiniz,</li>
+<li>yalnızca uygulama sürümü, platform, işletim sistemi sürümü, dil, kayıt şeması sürümü ve
+temizlenmiş hata satırlarını içerir,</li>
+<li>kişisel veriler, kullanıcı kimlikleri, Game Center takma adı/oyuncu kimliği, satın alma
+bilgileri, token/makbuzlar, URL sorgu parametreleri ve gizli değerler <strong>ayıklanır</strong>,</li>
+<li>“Günlüğü temizle” ile istediğiniz an silinebilir.</li>
+</ul>
+<p>Bu bir telemetri servisi değildir: sunucu, hesap veya arka uç yoktur.</p>
+
+<h2>2. Cihazınızda saklanan veriler</h2>
+<p>Oyun ilerlemeniz (en yüksek skor, yakılan fener sayısı, açılan bölgeler, çiy, seçili ışık rengi
+ve dil/ses/titreşim/efekt ayarlarınız) <strong>yalnızca cihazınızda</strong> saklanır:</p>
+<ul>
+<li>iOS’ta <code>NSUserDefaults</code> içinde (Capacitor Preferences eklentisi aracılığıyla),</li>
+<li>web önizlemesinde tarayıcının <code>localStorage</code> alanında.</li>
+</ul>
+<p>Kayıt iki kopya hâlinde tutulur (ana kayıt + son geçerli yedek) ki bir yazma hatasında ilerleme
+kaybolmasın; bozuk ana kayıt yedekten kurtarılır. Her iki kopya da cihazda kalır. Bu veriler hiçbir
+yere aktarılmaz. Uygulamayı silmek bu verileri de siler. Ayarlar’daki “Kaydı sıfırla” işlemi de tüm
+ilerlemeyi cihazda temizler.</p>
+<p>Kayıt sıfırlama ve yedek geri yükleme <strong>satın alma haklarını değiştirmez</strong>:
+hakların tek güvenilir kaynağı Apple’ın StoreKit’idir ve her açılışta oradan okunur.</p>
+
+<h2>3. Üçüncü taraflar</h2>
+<p><strong>Yok.</strong> Uygulamada reklam ağı, analitik, çökme raporlama, sosyal medya veya bulut
+senkronizasyon SDK’sı bulunmaz. Kullanılan açık kaynak bileşenler (Phaser, Capacitor ve Capacitor’ın
+App / Haptics / Preferences / Local Notifications eklentileri) cihaz üzerinde çalışır ve veri iletmez.</p>
+<p>Capacitor, Apple’ın gizlilik bildirimi sunması zorunlu SDK listesindedir. Kullandığımız
+<code>@capacitor/ios</code> sürümü kendi <code>PrivacyInfo.xcprivacy</code> dosyalarını getirir ve bu
+dosyalar “veri toplanmıyor, izleme yok” beyanındadır.</p>
+
+<h2>3a. Uygulama içi satın alma</h2>
+<p>Oyunun tamamı ücretsiz oynanır. İsteğe bağlı iki satın alma vardır (ikisi de tüketilmeyen):
+“Çiy İkiye Katlayıcı” ve “Destekçi Paketi”.</p>
+<ul>
+<li>Satın alma işlemi <strong>tamamen Apple tarafından</strong> yürütülür (StoreKit). Kart bilgisi,
+ad, adres veya Apple Account bilgisi oyuna <strong>hiçbir zaman ulaşmaz</strong>; oyun bu verileri
+görmez, istemez, saklamaz.</li>
+<li>Oyuna yalnızca tek bir bilgi gelir: bu ürünün bu Apple hesabında satın alınıp alınmadığı
+(doğrulanmış işlem). Bu bilgi çevrimdışı açılışta da görünsün diye cihazda saklanır; cihaz dışına
+gönderilmez.</li>
+<li>“Satın alımları geri yükle” düğmesi Apple’ın <code>AppStore.sync()</code> çağrısını kullanır;
+yine yalnızca satın alma durumu okunur.</li>
+<li>Apple, ödeme bilgisini kendi gizlilik politikasına göre toplar. Bu veri bizim tarafımızdan
+toplanmadığı için App Store gizlilik beyanımıza yazılmaz.</li>
+</ul>
+
+<h2>3b. Game Center</h2>
+<p>Game Center isteğe bağlıdır ve yalnızca siz oturum açmayı seçerseniz kullanılır.</p>
+<ul>
+<li>Oturum açıkken oyun Apple’ın Game Center servisine <strong>skor</strong> (en iyi skor, Günün
+Koşusu, Sonsuz Gece) ve <strong>başarım</strong> bilgisi gönderir. Bu veriler Apple tarafından
+toplanır ve Apple Account’unuzla ilişkilendirilir; takma adınız diğer Game Center oyuncularına
+görünür.</li>
+<li>Oyun bu verileri <strong>kendi sunucusuna almaz</strong>; kendi veritabanımız, analitiğimiz veya
+profil sistemimiz yoktur.</li>
+<li>Oturum yoksa hiçbir şey gönderilmez ve oyun tamamen normal çalışır.</li>
+<li>Game Center’ı kapatmak için: iOS → Ayarlar → Game Center.</li>
+</ul>
+
+<h2>3c. Bildirimler</h2>
+<p>Oyun size isteğe bağlı tek bir günlük hatırlatma gönderebilir. Bu bir <strong>yerel
+bildirimdir</strong>: tamamen cihazınızda zamanlanır, push sunucusu yoktur ve içerik “Bugünün
+haritası hazır.” gibi bir oyun mesajıdır.</p>
+<ul>
+<li>Varsayılan olarak <strong>kapalıdır</strong>. Bildirim izni yalnızca Ayarlar → Hatırlatma’yı
+açarsanız istenir; reddedebilirsiniz.</li>
+<li>Reddederseniz oyun normal çalışmaya devam eder. Seçiminizi istediğiniz an iOS Ayarlar →
+Bildirimler → Pırpır’dan değiştirebilirsiniz.</li>
+<li>Bildirimi göndermek için hiçbir veri toplanmaz.</li>
+</ul>
+
+<h2>4. Çocuklar</h2>
+<p>Uygulama 4+ olarak derecelendirilmiştir ve hiçbir kişisel veri toplamadığı için COPPA veya
+GDPR-K kapsamında çocuklardan veri toplama söz konusu değildir.</p>
+
+<h2>5. Haklarınız (GDPR / KVKK)</h2>
+<p>Veri toplanmadığı için silme, düzeltme veya taşıma talebine konu bir veri yoktur. Cihazınızdaki
+ilerlemeyi istediğiniz an uygulama içinden silebilirsiniz.</p>
+
+<h2>6. Değişiklikler</h2>
+<p>Bu politika değişirse bu sayfada güncellenir ve “Son güncelleme” tarihi değişir. Veri toplamaya
+başlanması gibi esaslı bir değişiklik, uygulama güncellemesiyle birlikte duyurulur.</p>
+
+<h2>7. İletişim</h2>
+<p>Gizlilikle ilgili sorular: <a href="mailto:kamilpostaagasi@gmail.com">kamilpostaagasi@gmail.com</a></p>
+
+<h2>App Store gizlilik beyanı</h2>
+<p>Bu sayfa App Store Connect’e verilen App Privacy yanıtlarıyla aynıdır: <strong>“Veri
+Toplanmıyor”</strong>, izleme kullanılmıyor (<code>NSUserTrackingUsageDescription</code> tanımlı
+değil), üçüncü taraf SDK yok ve <code>ITSAppUsesNonExemptEncryption</code> <code>false</code>.</p>
+<footer>Pırpır: Fener Ağacı — © 2026 Kamil Postaağası · <a href="mailto:kamilpostaagasi@gmail.com">kamilpostaagasi@gmail.com</a></footer>
+</main>
+</body>
+</html>

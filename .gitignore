@@ -8,3 +8,14 @@
 !content-tr.json
 !content-en.json
 !README.md
+
+# Pırpır: Fener Ağacı - App Store gizlilik politikası ve destek sayfaları.
+# `*` kuralı alt dizinleri de yok saydığı için her iki düzey açıkça izinlenir:
+# önce klasör (yoksa git dizine hiç inmez), sonra dosyalar (yoksa içerik izlenmez).
+!pirpir/
+!pirpir/privacy/
+!pirpir/privacy/index.html
+!pirpir/privacy/tr.html
+!pirpir/support/
+!pirpir/support/index.html
+!pirpir/support/tr.html

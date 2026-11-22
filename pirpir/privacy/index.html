@@ -83,7 +83,7 @@ the only reliable source for entitlements is Apple’s StoreKit, read at every l
 <h2>3. Third parties</h2>
 <p><strong>None.</strong> There is no advertising network, analytics, crash reporting, social-media
 or cloud-sync SDK in the app. The open-source components used (Phaser, Capacitor and Capacitor’s
-App / Haptics / Preferences / Local Notifications plugins) run on the device and transmit no data.</p>
+App / Haptics / Preferences plugins) run on the device and transmit no data.</p>
 <p>Capacitor is on Apple’s list of SDKs that must supply a privacy manifest. The
 <code>@capacitor/ios</code> version we use ships its own <code>PrivacyInfo.xcprivacy</code> files,
 and those files declare “no data collected, no tracking”.</p>
@@ -116,17 +116,10 @@ database, analytics or profile system.</li>
 <li>To turn Game Center off: iOS → Settings → Game Center.</li>
 </ul>
 
-<h2>3c. Notifications</h2>
-<p>The game can send you a single optional daily reminder. This is a <strong>local
-notification</strong>: it is scheduled entirely on your device, there is no push server, and the
-notification content is a game message such as “Today’s map is ready.”</p>
-<ul>
-<li>It is <strong>off by default</strong>. The notification permission is requested only if you
-turn on Settings → Reminder, and you can decline.</li>
-<li>If you decline, the game continues to work normally. You can change your choice at any time in
-iOS Settings → Notifications → Pırpır.</li>
-<li>No data is collected in order to send it.</li>
-</ul>
+<h2>3c. Notifications and reminders</h2>
+<p><strong>The app sends no notifications and never asks for notification permission.</strong>
+There is no daily reminder feature in the current version. No push server exists and no
+notification-related data is collected.</p>
 
 <h2>4. Children</h2>
 <p>The app is rated 4+ and, because it collects no personal data, there is no collection of data

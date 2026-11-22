@@ -10,6 +10,7 @@ style.css         tüm stiller (açık/koyu tema, mobil, print)
 script.js         JSON'u okuyup sayfayı render eder, "Devamı" toggle'ı
 content-tr.json   Türkçe içerik
 content-en.json   İngilizce içerik
+pirpir/           Pırpır uygulamasının App Store gizlilik (privacy/) ve destek (support/) sayfaları, EN index.html + TR tr.html
 ```
 
 Dil `?lang=tr` / `?lang=en` ile seçilir. Parametre yoksa Türkçe açılır. localStorage veya çerez kullanılmaz.
@@ -57,7 +58,11 @@ python3 -m http.server 4173
 
 Koyu tema, sistem ayarına bağlıdır (`prefers-color-scheme`). Print çıktısını denemek için tarayıcıda Cmd+P — uzun bio, gizli olsa bile baskıda açılır; dil seçici ve "Devamı" butonu basılmaz.
 
-## Vercel'e deploy
+## Deploy
+
+Canlı site GitHub Pages'ten yayınlanıyor (repo adı `kpostaagasi.github.io`; Settings → Pages → Deploy from branch: `main` / `root`). `main` dalına her push "pages build and deployment" iş akışını tetikler ve siteyi günceller.
+
+### Alternatif: Vercel
 
 Statik site, framework yok.
 
@@ -73,5 +78,3 @@ npx vercel --prod # canlı
 ```
 
 Sonrasında `main` dalına her push otomatik deploy olur. Özel alan adı bağlarsan `index.html` içindeki `canonical`, `hreflang` ve `og:url` adreslerini yeni alan adıyla güncelle.
-
-GitHub Pages de aynı dosyalarla çalışır (repo adı `kpostaagasi.github.io` olduğu için Settings → Pages → Deploy from branch: `main` / `root` yeterli).

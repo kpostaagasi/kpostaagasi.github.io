@@ -37,7 +37,7 @@ footer{margin-top:3rem;padding-top:1.2rem;border-top:1px solid #232c55;color:#9a
 <body>
 <main>
 <h1>Gizlilik Politikası</h1>
-<p class="lead">Pırpır: Fener Ağacı · Son güncelleme: 21 Kasım 2026</p>
+<p class="lead">Pırpır: Fener Ağacı · Son güncelleme: 2 Aralık 2026 </p>
 <nav><a href="index.html" hreflang="en" lang="en">English</a><a href="tr.html" aria-current="page" hreflang="tr">Türkçe</a><a href="../support/tr.html">Destek</a></nav>
 
 <div class="card">
@@ -51,23 +51,20 @@ göndermez, reklam/analitik/çökme raporlama SDK’sı içermez ve hiçbir izle
 bilgisini istemez. Konumunuza, kişilerinize, fotoğraflarınıza, mikrofonunuza, kameranıza ya da
 reklam kimliğine (IDFA) erişmez. Kullanım analitiği ve çökme raporlama servisi içermez.</p>
 
-<h3>1a. İsteğe bağlı tanılama raporu (yalnız cihazda)</h3>
-<p>Ayarlar ekranında <strong>“Tanılama raporu”</strong> bölümü vardır. Uygulamanın kendi yerel hata
-günlüğünü gösterir (en çok 40 satır / 8 000 karakter). Bu günlük:</p>
+<h3>1a. Yerel hata günlüğü (yalnız cihazda)</h3>
+<p>Uygulama, ileriki güncellemelerde sorunları düzeltmeyi kolaylaştırmak için cihazınızda küçük bir
+hata günlüğü tutabilir (en çok 40 satır / 8 000 karakter). Bu günlük:</p>
 <ul>
-<li><strong>yalnızca cihazınızda</strong> tutulur; hiçbir ağ isteği yapmaz,</li>
-<li>kendiliğinden hiçbir yere gönderilmez — yalnızca <em>siz</em> “Paylaş”a bastığınızda iOS’un
-sistem paylaşım sayfası açılır ve orada da vazgeçebilirsiniz,</li>
-<li>yalnızca uygulama sürümü, platform, işletim sistemi sürümü, dil, kayıt şeması sürümü ve
-temizlenmiş hata satırlarını içerir,</li>
+<li><strong>yalnızca cihazınızda</strong> tutulur; uygulama hiçbir ağ isteği yapmaz,</li>
+<li>hiçbir yere gönderilmez; uygulamada bu günlüğü gösteren ya da paylaşan bir ekran yoktur,</li>
 <li>kişisel veriler, kullanıcı kimlikleri, Game Center takma adı/oyuncu kimliği, satın alma
 bilgileri, token/makbuzlar, URL sorgu parametreleri ve gizli değerler <strong>ayıklanır</strong>,</li>
-<li>“Günlüğü temizle” ile istediğiniz an silinebilir.</li>
+<li>uygulama silindiğinde onunla birlikte silinir.</li>
 </ul>
 <p>Bu bir telemetri servisi değildir: sunucu, hesap veya arka uç yoktur.</p>
 
 <h2>2. Cihazınızda saklanan veriler</h2>
-<p>Oyun ilerlemeniz (en yüksek skor, yakılan fener sayısı, açılan bölgeler, çiy, seçili ışık rengi
+<p>Oyun ilerlemeniz (en yüksek skor, yakılan fener sayısı, açılan bölgeler, ışık zerresi, seçili ışık rengi
 ve dil/ses/titreşim/efekt ayarlarınız) <strong>yalnızca cihazınızda</strong> saklanır:</p>
 <ul>
 <li>iOS’ta <code>NSUserDefaults</code> içinde (Capacitor Preferences eklentisi aracılığıyla),</li>
@@ -90,7 +87,7 @@ dosyalar “veri toplanmıyor, izleme yok” beyanındadır.</p>
 
 <h2>3a. Uygulama içi satın alma</h2>
 <p>Oyunun tamamı ücretsiz oynanır. İsteğe bağlı iki satın alma vardır (ikisi de tüketilmeyen):
-“Çiy İkiye Katlayıcı” ve “Destekçi Paketi”.</p>
+“Işık İkiye Katlayıcı” ve “Destekçi Paketi”.</p>
 <ul>
 <li>Satın alma işlemi <strong>tamamen Apple tarafından</strong> yürütülür (StoreKit). Kart bilgisi,
 ad, adres veya Apple Account bilgisi oyuna <strong>hiçbir zaman ulaşmaz</strong>; oyun bu verileri
